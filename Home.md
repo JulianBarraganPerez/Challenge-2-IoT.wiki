@@ -5,9 +5,9 @@ El control preciso de la temperatura y humedad es crucial para garantizar la est
 ### 1.2 Justificación
 El sistema propuesto garantiza un control eficiente de las condiciones del ambiente en la incubadora, lo cual es esencial para el bienestar de los recién nacidos. La automatización de estas funciones mejora la precisión y reduce la intervención manual.
 ## 1.3 Estructura de la Documentación
-Resumen General
-Solución Propuesta
-Configuración Experimental
-Autoevaluación del Protocolo de Pruebas
-Conclusiones y Trabajo Futuro
-Anexos
+### Resumen General
+### Solución Propuesta
+### Configuración Experimental
+### Autoevaluación del Protocolo de Pruebas
+### Conclusiones y Trabajo Futuro
+### Anexos
